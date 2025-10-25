@@ -17,7 +17,7 @@ A Flutter mobile application for browsing, adding, searching, and managing recip
 
 <img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2025-10-26 at 00 28 27" src="https://github.com/user-attachments/assets/1ce3be6f-4c24-4417-b6bf-f2a00c3c524c" />
 
-<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2025-10-26 at 00 28 27" src="https://github.com/user-attachments/assets/fe61b92b-893f-43e0-a846-07ceb323b4ea" />
+<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2025-10-26 at 00 28 16" src="https://github.com/user-attachments/assets/f94fcc60-41e3-4041-ab94-f99ce0f96db9" />
 
 <img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2025-10-26 at 00 33 34" src="https://github.com/user-attachments/assets/49453c1b-c08e-456b-bf2e-d9a5cb0ae057" />
 
