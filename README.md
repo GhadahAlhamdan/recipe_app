@@ -11,6 +11,16 @@ A Flutter mobile application for browsing, adding, searching, and managing recip
 7. Persistent storage using SharedPreferences
 
 ## Screenshots
+![Uploading Simulator Screenshot - iPhone 16 Pro - 2025-10-26 at 00.28.05.png…]()
+![Uploa
+<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2025-10-26 at 00 28 27" src="https://github.com/user-attachments/assets/1ce3be6f-4c24-4417-b6bf-f2a00c3c524c" />
+ding Simulator Screenshot - iPhone 16 Pro - 2025-10-26 at 00.28.16.png…]()
+
+<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2025-10-26 at 00 28 27" src="https://github.com/user-attachments/assets/fe61b92b-893f-43e0-a846-07ceb323b4ea" />
+
+
+
+
 
 ## Screen recording
 
