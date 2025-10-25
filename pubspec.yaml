@@ -1,0 +1,42 @@
+name: recipe_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^16.3.0
+  flutter_bloc: ^9.1.1
+  bloc: ^9.1.0
+  dart_mappable: ^4.6.1
+  shared_preferences: ^2.5.3
+  google_fonts: ^6.2.1
+  image_picker: ^1.2.0
+  uuid: ^4.5.1
+  animations: ^2.1.0
+  path_provider: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.10.0
+  dart_mappable_builder: ^4.6.1
+
+flutter:
+  uses-material-design: true
+  assets:
+   - assets/images/
+   - assets/icons/
+
+  fonts:
+    - family: Bricolage Grotesque
+      fonts:
+        - asset: assets/fonts/Bricolage_Grotesque/BricolageGrotesque-Regular.ttf
+        - asset: assets/fonts/Bricolage_Grotesque/BricolageGrotesque-Medium.ttf
+        - asset: assets/fonts/Bricolage_Grotesque/BricolageGrotesque-SemiBold.ttf
+        - asset: assets/fonts/Bricolage_Grotesque/BricolageGrotesque-Bold.ttf
